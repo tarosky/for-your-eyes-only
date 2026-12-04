@@ -9,6 +9,11 @@
 .DS_Store
 .claude
 .wordpress-org
+.wp-env.json
+.eslintrc
+.stylelintrc.json
+.node-version
+postcss.config.js
 Thumbs.db
 behat.yml
 bin
